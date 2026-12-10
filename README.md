@@ -1,7 +1,6 @@
 # DocVault – Document Management System
 
 A full-featured Document Management System built with React + Vite.  
-Designed as per the SRS prepared at **Jaypee University of Information Technology**.
 
 ## Features
 
